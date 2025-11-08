@@ -1,0 +1,5 @@
+{
+  "name": "AI Magic Card Generator",
+  "description": "Generate unique Magic: The Gathering cards with AI-powered text and visuals. Describe your card concept, and watch as Gemini creates the rules and Imagen brings it to life with stunning artwork.",
+  "requestFramePermissions": []
+}
